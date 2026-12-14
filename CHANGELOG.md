@@ -1,3 +1,9 @@
+# [3.1.0](https://github.com/d-tw/autoenv-nginx-image/compare/v3.0.8...v3.1.0) (2026-12-14)
+
+### Features
+
+* support env var interpolation in file mode ([db4dafc](https://github.com/d-tw/autoenv-nginx-image/commit/db4dafc83820be4a8ff2446a1fdf29cac34d9066))
+
 ## [3.0.8](https://github.com/d-tw/autoenv-nginx-image/compare/v3.0.7...v3.0.8) (2026-12-14)
 
 ### Bug Fixes
