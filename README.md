@@ -112,6 +112,9 @@ The source of the exposed config is selected with the `AUTOENV_MODE` environment
 - `autoenv`: expose environment variables matching a prefix. All variables with the prefix `APP_` are exposed by default; set `AUTOENV_PREFIX` to change it.
 - `file`: serve the contents of a JSON file as-is. Set `AUTOENV_FILE` to the path of a file containing a JSON object (mount it into the container). The container fails to start if the file is missing or isn't a valid JSON object.
 
+    - `AUTOENV_FILE_INTERPOLATE`: set to `true` to substitute environment variables into the file's string values at startup, for example values projected by the Kubernetes Downwards API. Use `${NAME}` (the container fails to start if `NAME` is unset) or `${NAME:-default}` (used when `NAME` is unset or empty), and `$${` for a literal `${`. Keys and non-string values are left untouched.
+    - `AUTOENV_FILE_INTERPOLATE_ALLOW`: optional comma-separated list of variable names (`*` wildcards allowed, e.g. `POD_*,NODE_NAME`) that may be referenced. Referencing anything else fails startup. Recommended, as otherwise the file can expose any environment variable.
+
 Everything exposed is publicly readable, so don't include secrets.
 
 **HTTP Port**

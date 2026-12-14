@@ -1,0 +1,1 @@
+{"podName":"pod-1","nested":{"region":"eu","list":["pod-1-a","${POD_NAME}"]},"count":3,"label":"pod/pod-1/node-1"}

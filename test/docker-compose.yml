@@ -51,6 +51,24 @@ services:
         volumes:
             - ./file_fixtures/config.json:/config/config.json
 
+    autoenv-file-interpolate:
+        environment:
+            AUTOENV_MODE: file
+            AUTOENV_FILE: /config/config.json
+            AUTOENV_FILE_INTERPOLATE: true
+            AUTOENV_FILE_INTERPOLATE_ALLOW: POD_*,NODE_NAME,REGION
+            POD_NAME: pod-1
+            NODE_NAME: node-1
+            SECRET_VAR: not_allowed
+            PORT: 80
+        image: ${AUTOENV_IMAGE}
+        networks:
+            - default
+        expose:
+            - 80
+        volumes:
+            - ./file_fixtures/interpolate.json:/config/config.json
+
     # HTML injection test containers
     autoenv-html-default:
         environment:
@@ -133,6 +151,7 @@ services:
             - autoenv-port-test
             - autoenv-custom
             - autoenv-file
+            - autoenv-file-interpolate
             - autoenv-html-default
             - autoenv-html-custom
             - autoenv-html-disabled
