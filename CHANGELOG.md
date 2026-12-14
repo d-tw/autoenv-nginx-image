@@ -1,3 +1,9 @@
+## [3.0.8](https://github.com/d-tw/autoenv-nginx-image/compare/v3.0.7...v3.0.8) (2026-12-14)
+
+### Bug Fixes
+
+* bump pinned nodejs apk version ([17d710b](https://github.com/d-tw/autoenv-nginx-image/commit/17d710b16f67c90160e221ffc0d52fe94892ba04))
+
 ## [3.0.7](https://github.com/d-tw/autoenv-nginx-image/compare/v3.0.6...v3.0.7) (2026-11-28)
 
 ### Bug Fixes
