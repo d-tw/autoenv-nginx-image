@@ -1031,9 +1031,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@semantic-release/exec@npm:^7.1.0":
-  version: 7.1.0
-  resolution: "@semantic-release/exec@npm:7.1.0"
+"@semantic-release/exec@npm:^8.0.0":
+  version: 8.0.0
+  resolution: "@semantic-release/exec@npm:8.0.0"
   dependencies:
     "@semantic-release/error": "npm:^4.0.0"
     aggregate-error: "npm:^3.0.0"
@@ -1042,8 +1042,8 @@ __metadata:
     lodash-es: "npm:^4.17.21"
     parse-json: "npm:^8.0.0"
   peerDependencies:
-    semantic-release: ">=24.1.0"
-  checksum: 10/5dbf5cdc7ee58b7515973a556825892f89ba2286f2fe5a56cd054b06ad8f6b08e27e3b87f8dc93d7c655f67be7d20899e463f09141aa1586679d1a135859a366
+    "@semantic-release/core": ">=1.0.0"
+  checksum: 10/a23d47f11a0967c6a0f8dda9dc519e395723cba86129eee4f11a19d5bb50e0171b0ab3de045fb3e125184bcd364f6a636770376fd1ffee774d1aa817f2944fc7
   languageName: node
   linkType: hard
 
@@ -2441,7 +2441,7 @@ __metadata:
     "@commitlint/config-conventional": "npm:^21.3.0"
     "@eslint/js": "npm:^10.0.1"
     "@semantic-release/changelog": "npm:^7.0.0"
-    "@semantic-release/exec": "npm:^7.1.0"
+    "@semantic-release/exec": "npm:^8.0.0"
     "@semantic-release/git": "npm:^11.0.1"
     "@semantic-release/github": "npm:^12.0.11"
     "@swc/core": "npm:^1.16.30"
