@@ -1,3 +1,9 @@
+## [3.1.1](https://github.com/d-tw/autoenv-nginx-image/compare/v3.1.0...v3.1.1) (2026-12-21)
+
+### Bug Fixes
+
+* bump base image to rebuild with patched busybox and sqlite ([618f653](https://github.com/d-tw/autoenv-nginx-image/commit/618f653956208c2de7edee098e13c23636749ff4))
+
 # [3.1.0](https://github.com/d-tw/autoenv-nginx-image/compare/v3.0.8...v3.1.0) (2026-12-14)
 
 ### Features
