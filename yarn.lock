@@ -948,16 +948,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@semantic-release/changelog@npm:^7.0.0":
-  version: 7.0.0
-  resolution: "@semantic-release/changelog@npm:7.0.0"
+"@semantic-release/changelog@npm:^8.0.0":
+  version: 8.0.0
+  resolution: "@semantic-release/changelog@npm:8.0.0"
   dependencies:
     "@semantic-release/error": "npm:^4.0.0"
     aggregate-error: "npm:^5.0.0"
     lodash-es: "npm:^4.17.21"
   peerDependencies:
-    semantic-release: ">=20.1.0"
-  checksum: 10/51750fe7f5bc782521d44232764a78d628a44d62886bc7df7c4b6a2b9b5044ad20145b3f744acb8ab8312c425202b84f2e4126fdcd03ac7f2b353c78ec678d9a
+    "@semantic-release/core": ">=1.0.0"
+  checksum: 10/eb7395b59aba28a928f50a8064f3645f72a9a66bd38d7906db9fe19e79585c156732b7d2f6ef56150ae0f7600e803032cc1a3ad0671acbba02ba97e9c480436d
   languageName: node
   linkType: hard
 
@@ -1015,9 +1015,9 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@semantic-release/exec@npm:^7.1.0":
-  version: 7.1.0
-  resolution: "@semantic-release/exec@npm:7.1.0"
+"@semantic-release/exec@npm:^8.0.0":
+  version: 8.0.0
+  resolution: "@semantic-release/exec@npm:8.0.0"
   dependencies:
     "@semantic-release/error": "npm:^4.0.0"
     aggregate-error: "npm:^3.0.0"
@@ -1026,14 +1026,14 @@ __metadata:
     lodash-es: "npm:^4.17.21"
     parse-json: "npm:^8.0.0"
   peerDependencies:
-    semantic-release: ">=24.1.0"
-  checksum: 10/5dbf5cdc7ee58b7515973a556825892f89ba2286f2fe5a56cd054b06ad8f6b08e27e3b87f8dc93d7c655f67be7d20899e463f09141aa1586679d1a135859a366
+    "@semantic-release/core": ">=1.0.0"
+  checksum: 10/a23d47f11a0967c6a0f8dda9dc519e395723cba86129eee4f11a19d5bb50e0171b0ab3de045fb3e125184bcd364f6a636770376fd1ffee774d1aa817f2944fc7
   languageName: node
   linkType: hard
 
-"@semantic-release/git@npm:^11.0.1":
-  version: 11.0.1
-  resolution: "@semantic-release/git@npm:11.0.1"
+"@semantic-release/git@npm:^12.0.0":
+  version: 12.0.0
+  resolution: "@semantic-release/git@npm:12.0.0"
   dependencies:
     "@semantic-release/error": "npm:^4.0.0"
     aggregate-error: "npm:^5.0.0"
@@ -1044,8 +1044,8 @@ __metadata:
     micromatch: "npm:^4.0.0"
     p-reduce: "npm:^3.0.0"
   peerDependencies:
-    semantic-release: ">=20.1.0"
-  checksum: 10/07a5e2c2ddb3459f808c7d663e6ff035554bb8c6e9cb1f5171fb6a5e221d1fff2197687183a9029d11dea428cefa5558c8a9ae105ca3c2d141be54cb8b21705f
+    "@semantic-release/core": ">=1.0.0"
+  checksum: 10/51b59627b2ba801002df8fd775325000f176ad5ecd80b105bb51ece78249b280d98dcb41d80b0a6bd2debbf47dc124d011d27d1c4687f7dc36a86f9afdde41ba
   languageName: node
   linkType: hard
 
@@ -2420,9 +2420,10 @@ __metadata:
   dependencies:
     "@commitlint/config-conventional": "npm:^21.3.0"
     "@eslint/js": "npm:^10.0.1"
-    "@semantic-release/changelog": "npm:^7.0.0"
-    "@semantic-release/exec": "npm:^7.1.0"
-    "@semantic-release/git": "npm:^11.0.1"
+    "@semantic-release/changelog": "npm:^8.0.0"
+    "@semantic-release/core": "npm:^1.0.0"
+    "@semantic-release/exec": "npm:^8.0.0"
+    "@semantic-release/git": "npm:^12.0.0"
     "@semantic-release/github": "npm:^12.0.11"
     "@swc/core": "npm:^1.16.30"
     "@swc/helpers": "npm:^0.5.24"
