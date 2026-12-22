@@ -1,3 +1,9 @@
+## [3.1.2](https://github.com/d-tw/autoenv-nginx-image/compare/v3.1.1...v3.1.2) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** resolve tar, glob and minimatch to patched versions ([beb6a8d](https://github.com/d-tw/autoenv-nginx-image/commit/beb6a8d9443248d3a070a78354bfa8dd6e4e6776))
+
 ## [3.1.1](https://github.com/d-tw/autoenv-nginx-image/compare/v3.1.0...v3.1.1) (2026-12-21)
 
 ### Bug Fixes
